@@ -1,0 +1,45 @@
+/* Luz del páramo según la hora. La usan el horizonte de Hoy y la entrada. */
+@layer base {
+  :root,
+  [data-luz='dia'] {
+    --cielo-alto: oklch(0.87 0.045 222);
+    --cielo-bajo: oklch(0.955 0.018 205);
+    --capa-1: oklch(0.8 0.045 212);
+    --capa-2: oklch(0.7 0.055 206);
+    --capa-3: oklch(0.57 0.065 200);
+    --capa-4: oklch(0.42 0.072 192);
+    --capa-5: oklch(0.3 0.055 198);
+    --capa-niebla: oklch(0.9 0.025 205);
+    --astro: var(--color-frailejon);
+    --sobre-cielo: var(--color-tinta);
+  }
+
+  [data-luz='amanecer'] {
+    --cielo-alto: oklch(0.86 0.045 235);
+    --cielo-bajo: oklch(0.95 0.055 88);
+    --capa-1: oklch(0.82 0.04 225);
+    --capa-niebla: oklch(0.93 0.035 95);
+  }
+
+  [data-luz='atardecer'] {
+    --cielo-alto: oklch(0.8 0.055 255);
+    --cielo-bajo: oklch(0.9 0.07 65);
+    --capa-1: oklch(0.76 0.045 250);
+    --capa-2: oklch(0.64 0.055 235);
+    --capa-3: oklch(0.52 0.06 215);
+    --capa-niebla: oklch(0.87 0.04 60);
+  }
+
+  [data-luz='noche'] {
+    --cielo-alto: oklch(0.27 0.055 250);
+    --cielo-bajo: oklch(0.46 0.06 235);
+    --capa-1: oklch(0.385 0.055 225);
+    --capa-2: oklch(0.345 0.055 215);
+    --capa-3: oklch(0.305 0.052 208);
+    --capa-4: oklch(0.265 0.047 202);
+    --capa-5: oklch(0.24 0.04 202);
+    --capa-niebla: oklch(0.42 0.05 222);
+    --astro: oklch(0.95 0.03 97);
+    --sobre-cielo: var(--color-nube);
+  }
+}

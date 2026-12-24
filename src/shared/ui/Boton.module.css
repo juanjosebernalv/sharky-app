@@ -1,0 +1,18 @@
+@reference '../../styles/app.css';
+
+.boton {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-control px-5 py-2 text-base font-bold;
+  @apply transition-colors duration-200 disabled:cursor-not-allowed disabled:opacity-55;
+}
+
+.primario {
+  @apply bg-pino text-nube hover:bg-pino-hondo;
+}
+
+.secundario {
+  @apply border border-borde bg-nube text-pino-hondo hover:bg-pino-claro;
+}
+
+.texto {
+  @apply px-2 text-pino underline decoration-1 underline-offset-4 hover:text-pino-hondo hover:decoration-2;
+}

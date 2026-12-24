@@ -1,0 +1,399 @@
+{
+  "id": "plan-demo-001",
+  "desde": "2026-12-11",
+  "profesional": "Dra. Laura Méndez",
+  "dias": [
+    {
+      "numero": 1,
+      "nombre": "Lentejas y trucha",
+      "comidas": [
+        {
+          "tiempo": "desayuno",
+          "titulo": "Avena con papaya y nueces",
+          "porciones": [
+            {
+              "alimentoId": "avena",
+              "intercambios": 1.5
+            },
+            {
+              "alimentoId": "yogur",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "papaya",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "nuez",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "media-manana",
+          "titulo": "Una manzana y almendras",
+          "porciones": [
+            {
+              "alimentoId": "manzana",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "almendra",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "almuerzo",
+          "titulo": "Lentejas con pollo y ensalada",
+          "porciones": [
+            {
+              "alimentoId": "lenteja",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "pollo",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "arroz-integral",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "tomate",
+              "intercambios": 0.5
+            },
+            {
+              "alimentoId": "lechuga",
+              "intercambios": 0.5
+            },
+            {
+              "alimentoId": "aceite-oliva",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "cena",
+          "titulo": "Trucha con papa y brócoli",
+          "porciones": [
+            {
+              "alimentoId": "trucha",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "papa",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "brocoli",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "aceite-oliva",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "aromatica",
+              "intercambios": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "nombre": "Huevos y pollo",
+      "comidas": [
+        {
+          "tiempo": "desayuno",
+          "titulo": "Huevos con arepa y guayaba",
+          "porciones": [
+            {
+              "alimentoId": "huevo",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "arepa",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "tomate",
+              "intercambios": 0.5
+            },
+            {
+              "alimentoId": "guayaba",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "almuerzo",
+          "titulo": "Cerdo con quinua y habichuela",
+          "porciones": [
+            {
+              "alimentoId": "cerdo",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "quinua",
+              "intercambios": 1.5
+            },
+            {
+              "alimentoId": "habichuela",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "aguacate",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "media-tarde",
+          "titulo": "Yogur con piña y chía",
+          "porciones": [
+            {
+              "alimentoId": "yogur",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "pina",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "chia",
+              "intercambios": 0.5
+            }
+          ]
+        },
+        {
+          "tiempo": "cena",
+          "titulo": "Pollo con arracacha y espinaca",
+          "porciones": [
+            {
+              "alimentoId": "pollo",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "arracacha",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "espinaca",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "aceite-oliva",
+              "intercambios": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "nombre": "Garbanzos y tilapia",
+      "comidas": [
+        {
+          "tiempo": "desayuno",
+          "titulo": "Pan de centeno con queso fresco",
+          "porciones": [
+            {
+              "alimentoId": "pan-centeno",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "queso-fresco",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "pera",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "aromatica",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "media-manana",
+          "titulo": "Granadilla y maní",
+          "porciones": [
+            {
+              "alimentoId": "granadilla",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "mani",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "almuerzo",
+          "titulo": "Tilapia con plátano y ensalada",
+          "porciones": [
+            {
+              "alimentoId": "tilapia",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "platano-verde",
+              "intercambios": 1.5
+            },
+            {
+              "alimentoId": "zanahoria",
+              "intercambios": 0.5
+            },
+            {
+              "alimentoId": "pepino",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "aguacate",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "media-tarde",
+          "titulo": "Kumis sin azúcar",
+          "porciones": [
+            {
+              "alimentoId": "kumis",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "cena",
+          "titulo": "Garbanzos con calabacín",
+          "porciones": [
+            {
+              "alimentoId": "garbanzo",
+              "intercambios": 1.5
+            },
+            {
+              "alimentoId": "calabacin",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "tomate",
+              "intercambios": 0.5
+            },
+            {
+              "alimentoId": "aceite-oliva",
+              "intercambios": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "nombre": "Res y fríjol negro",
+      "comidas": [
+        {
+          "tiempo": "desayuno",
+          "titulo": "Avena con leche y banano",
+          "porciones": [
+            {
+              "alimentoId": "avena",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "leche",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "banano",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "chia",
+              "intercambios": 0.5
+            }
+          ]
+        },
+        {
+          "tiempo": "media-manana",
+          "titulo": "Mango picado y almendras",
+          "porciones": [
+            {
+              "alimentoId": "mango",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "almendra",
+              "intercambios": 0.5
+            }
+          ]
+        },
+        {
+          "tiempo": "almuerzo",
+          "titulo": "Fríjol negro con res y arroz",
+          "porciones": [
+            {
+              "alimentoId": "frijol-negro",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "res",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "arroz-integral",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "tomate",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "aguacate",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "cena",
+          "titulo": "Atún con pasta y verduras",
+          "porciones": [
+            {
+              "alimentoId": "atun",
+              "intercambios": 1
+            },
+            {
+              "alimentoId": "pasta",
+              "intercambios": 1.5
+            },
+            {
+              "alimentoId": "brocoli",
+              "intercambios": 0.5
+            },
+            {
+              "alimentoId": "zanahoria",
+              "intercambios": 0.5
+            },
+            {
+              "alimentoId": "aceite-oliva",
+              "intercambios": 1
+            }
+          ]
+        },
+        {
+          "tiempo": "refrigerio",
+          "titulo": "Aromática antes de dormir",
+          "porciones": [
+            {
+              "alimentoId": "aromatica",
+              "intercambios": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

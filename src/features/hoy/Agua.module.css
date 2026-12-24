@@ -1,0 +1,32 @@
+@reference '../../styles/app.css';
+
+.titulo {
+  @apply text-lg;
+}
+
+.control {
+  @apply mt-2 flex items-center justify-between gap-3;
+}
+
+.boton {
+  @apply grid size-12 place-items-center rounded-full border border-borde bg-nube text-pino-hondo;
+  @apply transition-colors duration-200 hover:bg-pino-claro disabled:cursor-not-allowed disabled:opacity-45;
+}
+
+.cuenta strong {
+  @apply text-xl;
+}
+
+.vasos {
+  @apply mt-4 flex gap-1.5;
+}
+
+.vaso {
+  @apply h-9 flex-1 rounded-t-xs rounded-b-md border border-borde;
+  background: linear-gradient(var(--color-pino-claro) 0 0) bottom / 100% 0% no-repeat;
+  transition: background-size 400ms var(--ease-calma);
+}
+
+.vaso[data-lleno] {
+  background-size: 100% 78%;
+}

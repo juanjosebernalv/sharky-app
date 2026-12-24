@@ -1,0 +1,69 @@
+@reference '../../styles/app.css';
+
+.dias {
+  @apply grid grid-cols-4 gap-1 rounded-control bg-bruma p-1 sm:max-w-md;
+}
+
+.dia {
+  @apply grid min-h-11 place-items-center rounded-md font-bold text-tinta-suave transition-colors duration-200 hover:text-tinta;
+}
+
+.dia[aria-current='page'] {
+  @apply bg-nube text-pino-hondo;
+}
+
+.encabezado {
+  @apply mt-8 mb-4 flex flex-wrap items-center justify-between gap-3;
+}
+
+.nombre {
+  @apply text-xl;
+}
+
+.hoy {
+  @apply rounded-full bg-frailejon px-4 py-1 text-sm font-bold;
+}
+
+.comidas {
+  @apply border-y border-linea;
+}
+
+.comida {
+  @apply grid gap-3 border-t border-linea py-6 first:border-t-0 md:grid-cols-[14rem_minmax(0,1fr)] md:gap-8;
+}
+
+.tiempo {
+  @apply text-lg;
+}
+
+.detalle {
+  @apply text-sm text-tinta-suave text-pretty;
+}
+
+.porciones {
+  @apply divide-y divide-linea;
+}
+
+.porcion {
+  @apply flex min-h-12 items-center justify-between gap-4 py-1;
+}
+
+.enlace {
+  @apply inline-flex min-h-11 items-center underline decoration-linea decoration-2 underline-offset-4 hover:decoration-pino;
+}
+
+.medida {
+  @apply shrink-0 text-right;
+}
+
+.gramos {
+  @apply ml-2 inline-block w-12 text-sm lining-nums tabular-nums text-tinta-suave;
+}
+
+.nota {
+  @apply mb-4 max-w-[62ch] text-sm text-tinta-suave;
+}
+
+.nota a {
+  @apply font-bold text-pino underline decoration-1 underline-offset-4 hover:decoration-2;
+}

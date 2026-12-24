@@ -1,0 +1,46 @@
+@reference '../../styles/app.css';
+
+.cabecera {
+  background: linear-gradient(var(--cielo-alto), var(--cielo-bajo) 75%);
+  color: var(--sobre-cielo);
+}
+
+.saludo {
+  @apply relative z-1 mx-auto max-w-5xl px-5 pt-7 lg:px-10 lg:pt-10;
+}
+
+.fecha {
+  @apply text-2xl font-extrabold lg:text-3xl;
+}
+
+.frase {
+  @apply mt-1 text-lg;
+}
+
+.cuerpo {
+  @apply mx-auto grid max-w-5xl gap-10 px-4 pt-6 sm:px-5 lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-12 lg:px-10 lg:pt-8;
+}
+
+.menu {
+  @apply flex flex-wrap items-center gap-x-3 gap-y-1 px-1 font-medium;
+}
+
+.selector {
+  @apply min-h-11 min-w-0 flex-1 rounded-control border border-borde bg-nube px-3 font-bold text-pino-hondo sm:flex-none;
+}
+
+.comidas {
+  @apply mt-5 border-y border-linea;
+}
+
+.lateral {
+  @apply space-y-8 px-1 lg:pt-1;
+}
+
+.enlaces {
+  @apply text-sm text-tinta-suave;
+}
+
+.enlaces a {
+  @apply font-bold text-pino underline decoration-1 underline-offset-4 hover:decoration-2;
+}

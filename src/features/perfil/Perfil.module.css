@@ -1,0 +1,65 @@
+@reference '../../styles/app.css';
+
+.columnas {
+  @apply grid gap-12 lg:grid-cols-2;
+}
+
+.titulo {
+  @apply text-xl;
+}
+
+.cita {
+  @apply mt-1 mb-6;
+}
+
+.etiqueta {
+  @apply mb-1 block text-sm font-bold;
+}
+
+.notas {
+  @apply block w-full rounded-control border border-borde bg-nube px-3 py-2;
+}
+
+.ayuda {
+  @apply mt-2 text-sm text-tinta-suave text-pretty;
+}
+
+.acciones {
+  @apply mt-4 flex flex-wrap items-center gap-x-4 gap-y-3;
+}
+
+.acciones .ayuda {
+  @apply mt-0;
+}
+
+.datos {
+  @apply mt-2 divide-y divide-linea border-y border-linea;
+}
+
+.datos div {
+  @apply grid grid-cols-[7rem_minmax(0,1fr)] gap-3 py-3;
+}
+
+.datos dt {
+  @apply text-tinta-suave;
+}
+
+.datos dd {
+  @apply font-medium;
+}
+
+.enlaces {
+  @apply mt-4 flex gap-6;
+}
+
+.enlaces a {
+  @apply inline-flex min-h-11 items-center font-bold text-pino underline decoration-1 underline-offset-4 hover:decoration-2;
+}
+
+.demo {
+  @apply mt-12 border-t border-linea pt-8;
+}
+
+.texto {
+  @apply mt-1 max-w-[62ch] text-tinta-suave;
+}

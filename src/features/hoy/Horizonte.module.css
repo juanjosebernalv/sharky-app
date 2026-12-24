@@ -1,0 +1,50 @@
+@reference '../../styles/app.css';
+
+.horizonte {
+  @apply relative mt-2 h-40 lg:h-56;
+}
+
+.sol {
+  @apply absolute size-12 rounded-full lg:size-16;
+  left: var(--x);
+  top: var(--y);
+  translate: -50% -50%;
+  background: var(--astro);
+  transition: left 1s var(--ease-calma), top 1s var(--ease-calma);
+}
+
+.punto {
+  @apply absolute;
+  left: var(--x);
+  top: var(--y);
+}
+
+.boton {
+  @apply absolute flex h-16 w-11 -translate-x-1/2 -translate-y-3 flex-col items-center gap-1 rounded-control;
+}
+
+.boton:focus-visible {
+  outline-color: var(--color-frailejon);
+}
+
+.marca {
+  @apply grid size-6 place-items-center rounded-full border-2 border-nube bg-pino-hondo text-pino-hondo;
+  @apply transition-colors duration-300;
+}
+
+.marca svg {
+  @apply size-4;
+  stroke-width: 3;
+}
+
+.boton[data-estado='registrada'] .marca {
+  @apply bg-nube;
+}
+
+.boton[data-estado='proxima'] .marca {
+  @apply border-frailejon bg-frailejon;
+}
+
+.hora {
+  @apply text-xs font-bold whitespace-nowrap text-nube;
+}

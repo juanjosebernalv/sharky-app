@@ -1,0 +1,50 @@
+@reference '../../styles/app.css';
+
+.porcion {
+  @apply py-3;
+}
+
+.fila {
+  @apply flex items-center justify-between gap-3;
+}
+
+.texto {
+  @apply min-w-0;
+}
+
+.nombre {
+  @apply text-base font-medium;
+}
+
+.medida {
+  @apply text-base;
+}
+
+.gramos {
+  @apply ml-1 text-sm text-tinta-suave;
+}
+
+.original {
+  @apply text-sm text-tinta-suave;
+}
+
+.opciones {
+  @apply mt-1 pl-4 sm:pl-6;
+}
+
+.ayuda {
+  @apply pb-1 text-sm text-tinta-suave;
+}
+
+.lista {
+  @apply grid sm:grid-cols-2 sm:gap-x-3;
+}
+
+.opcion {
+  @apply flex min-h-12 w-full items-center justify-between gap-3 border-t border-linea px-1 py-1 text-left text-sm font-medium;
+  @apply transition-colors duration-150 hover:bg-pino-claro;
+}
+
+.opcionMedida {
+  @apply shrink-0 text-right text-tinta-suave;
+}

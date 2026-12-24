@@ -1,0 +1,36 @@
+# Dependencias y salida
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# Entorno
+.env
+.env.*
+!.env.example
+
+# Datos clínicos reales: nunca entran al repositorio
+*.pdf
+datos-privados/
+
+.DS_Store
+
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+
+# Logs y caches
+*.log
+npm-debug.log*
+.vite/
+.eslintcache
+*.tsbuildinfo
+
+# Archivos locales de configuración
+*.local
+
+# Documentación interna del proyecto: no se sube al repositorio
+docs/

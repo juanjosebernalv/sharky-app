@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-24T17:23:53.022Z",
+  "title": "Design System: AdelgazApp",
+  "extensions": {
+    "colorMeta": {
+      "niebla": {
+        "role": "neutral",
+        "displayName": "Niebla",
+        "canonical": "oklch(0.962 0.012 205)",
+        "tonalRamp": [
+          "oklch(0.15 0.005 205)",
+          "oklch(0.27 0.009 205)",
+          "oklch(0.38 0.011 205)",
+          "oklch(0.5 0.012 205)",
+          "oklch(0.62 0.012 205)",
+          "oklch(0.74 0.011 205)",
+          "oklch(0.85 0.007 205)",
+          "oklch(0.95 0.004 205)"
+        ]
+      },
+      "nube": {
+        "role": "neutral",
+        "displayName": "Nube",
+        "canonical": "oklch(0.993 0.004 205)",
+        "tonalRamp": [
+          "oklch(0.15 0.002 205)",
+          "oklch(0.27 0.003 205)",
+          "oklch(0.38 0.004 205)",
+          "oklch(0.5 0.004 205)",
+          "oklch(0.62 0.004 205)",
+          "oklch(0.74 0.004 205)",
+          "oklch(0.85 0.002 205)",
+          "oklch(0.95 0.001 205)"
+        ]
+      },
+      "bruma": {
+        "role": "neutral",
+        "displayName": "Bruma",
+        "canonical": "oklch(0.915 0.022 205)",
+        "tonalRamp": [
+          "oklch(0.15 0.01 205)",
+          "oklch(0.27 0.017 205)",
+          "oklch(0.38 0.021 205)",
+          "oklch(0.5 0.022 205)",
+          "oklch(0.62 0.022 205)",
+          "oklch(0.74 0.02 205)",
+          "oklch(0.85 0.013 205)",
+          "oklch(0.95 0.007 205)"
+        ]
+      },
+      "linea": {
+        "role": "neutral",
+        "displayName": "Línea",
+        "canonical": "oklch(0.85 0.026 205)",
+        "tonalRamp": [
+          "oklch(0.15 0.012 205)",
+          "oklch(0.27 0.019 205)",
+          "oklch(0.38 0.025 205)",
+          "oklch(0.5 0.026 205)",
+          "oklch(0.62 0.026 205)",
+          "oklch(0.74 0.023 205)",
+          "oklch(0.85 0.016 205)",
+          "oklch(0.95 0.008 205)"
+        ]
+      },
+      "borde": {
+        "role": "neutral",
+        "displayName": "Borde",
+        "canonical": "oklch(0.58 0.045 205)",
+        "tonalRamp": [
+          "oklch(0.15 0.02 205)",
+          "oklch(0.27 0.034 205)",
+          "oklch(0.38 0.043 205)",
+          "oklch(0.5 0.045 205)",
+          "oklch(0.62 0.045 205)",
+          "oklch(0.74 0.041 205)",
+          "oklch(0.85 0.027 205)",
+          "oklch(0.95 0.013 205)"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "oklch(0.27 0.045 205)",
+        "tonalRamp": [
+          "oklch(0.15 0.02 205)",
+          "oklch(0.27 0.034 205)",
+          "oklch(0.38 0.043 205)",
+          "oklch(0.5 0.045 205)",
+          "oklch(0.62 0.045 205)",
+          "oklch(0.74 0.041 205)",
+          "oklch(0.85 0.027 205)",
+          "oklch(0.95 0.013 205)"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Tinta suave",
+        "canonical": "oklch(0.44 0.04 205)",
+        "tonalRamp": [
+          "oklch(0.15 0.018 205)",
+          "oklch(0.27 0.03 205)",
+          "oklch(0.38 0.038 205)",
+          "oklch(0.5 0.04 205)",
+          "oklch(0.62 0.04 205)",
+          "oklch(0.74 0.036 205)",
+          "oklch(0.85 0.024 205)",
+          "oklch(0.95 0.012 205)"
+        ]
+      },
+      "pino": {
+        "role": "primary",
+        "displayName": "Pino",
+        "canonical": "oklch(0.42 0.072 192)",
+        "tonalRamp": [
+          "oklch(0.15 0.032 192)",
+          "oklch(0.27 0.054 192)",
+          "oklch(0.38 0.068 192)",
+          "oklch(0.5 0.072 192)",
+          "oklch(0.62 0.072 192)",
+          "oklch(0.74 0.065 192)",
+          "oklch(0.85 0.043 192)",
+          "oklch(0.95 0.022 192)"
+        ]
+      },
+      "pino-hondo": {
+        "role": "primary",
+        "displayName": "Pino hondo",
+        "canonical": "oklch(0.3 0.055 198)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 198)",
+          "oklch(0.27 0.041 198)",
+          "oklch(0.38 0.052 198)",
+          "oklch(0.5 0.055 198)",
+          "oklch(0.62 0.055 198)",
+          "oklch(0.74 0.05 198)",
+          "oklch(0.85 0.033 198)",
+          "oklch(0.95 0.017 198)"
+        ]
+      },
+      "pino-claro": {
+        "role": "primary",
+        "displayName": "Pino claro",
+        "canonical": "oklch(0.89 0.045 190)",
+        "tonalRamp": [
+          "oklch(0.15 0.02 190)",
+          "oklch(0.27 0.034 190)",
+          "oklch(0.38 0.043 190)",
+          "oklch(0.5 0.045 190)",
+          "oklch(0.62 0.045 190)",
+          "oklch(0.74 0.041 190)",
+          "oklch(0.85 0.027 190)",
+          "oklch(0.95 0.013 190)"
+        ]
+      },
+      "frailejon": {
+        "role": "secondary",
+        "displayName": "Amarillo frailejón",
+        "canonical": "oklch(0.86 0.14 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.063 95)",
+          "oklch(0.27 0.105 95)",
+          "oklch(0.38 0.133 95)",
+          "oklch(0.5 0.14 95)",
+          "oklch(0.62 0.14 95)",
+          "oklch(0.74 0.126 95)",
+          "oklch(0.85 0.084 95)",
+          "oklch(0.95 0.042 95)"
+        ]
+      },
+      "arcilla": {
+        "role": "tertiary",
+        "displayName": "Arcilla",
+        "canonical": "oklch(0.47 0.12 35)",
+        "tonalRamp": [
+          "oklch(0.15 0.054 35)",
+          "oklch(0.27 0.09 35)",
+          "oklch(0.38 0.114 35)",
+          "oklch(0.5 0.12 35)",
+          "oklch(0.62 0.12 35)",
+          "oklch(0.74 0.108 35)",
+          "oklch(0.85 0.072 35)",
+          "oklch(0.95 0.036 35)"
+        ]
+      },
+      "arcilla-clara": {
+        "role": "tertiary",
+        "displayName": "Arcilla clara",
+        "canonical": "oklch(0.94 0.03 40)",
+        "tonalRamp": [
+          "oklch(0.15 0.013 40)",
+          "oklch(0.27 0.022 40)",
+          "oklch(0.38 0.028 40)",
+          "oklch(0.5 0.03 40)",
+          "oklch(0.62 0.03 40)",
+          "oklch(0.74 0.027 40)",
+          "oklch(0.85 0.018 40)",
+          "oklch(0.95 0.009 40)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Fecha de Hoy y títulos de sección desde 1024 px, y nombre en la entrada."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Fecha y títulos de sección por debajo de 1024 px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Subtítulos de sección y cifras destacadas."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Tiempos de comida, categorías y valores de la gráfica."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto general, alimentos y medidas."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Etiquetas, horas y medidas de Progreso."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Navegación del celular, horas del horizonte y unidades."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-calma",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Desplazamiento del sol (1 s) y llenado de los vasos (400 ms)."
+      },
+      {
+        "name": "color-control",
+        "value": "200ms",
+        "purpose": "Cambio de color en controles, filas y navegación."
+      },
+      {
+        "name": "color-fila",
+        "value": "150ms",
+        "purpose": "Hover de productos y opciones de cambio, y casillas."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Duración de animaciones y transiciones con movimiento reducido."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón primario",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal de una pantalla o confirmación.",
+      "html": "<button class=\"ds-btn-primary\">Intentar de nuevo</button>",
+      "css": ".ds-btn-primary { font-family: var(--font-sans); display: inline-flex; min-height: 44px; align-items: center; justify-content: center; padding: 8px 20px; border: 0; border-radius: var(--radius-control); font-size: 1.125rem; line-height: 1.5; font-weight: 700; cursor: pointer; transition: color 200ms, background-color 200ms; background: var(--color-pino); color: var(--color-nube); } .ds-btn-primary:hover, .ds-btn-primary:active { background: var(--color-pino-hondo); } .ds-btn-primary:focus-visible { outline: 3px solid var(--color-pino); outline-offset: 2px; } .ds-btn-primary:disabled { cursor: not-allowed; opacity: 0.55; }"
+    },
+    {
+      "name": "Botón secundario",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acción disponible que no domina la pantalla.",
+      "html": "<button class=\"ds-btn-secondary\">Agregar</button>",
+      "css": ".ds-btn-secondary { font-family: var(--font-sans); display: inline-flex; min-height: 44px; align-items: center; justify-content: center; padding: 8px 20px; border: 0; border-radius: var(--radius-control); font-size: 1.125rem; line-height: 1.5; font-weight: 700; cursor: pointer; transition: color 200ms, background-color 200ms; border: 1px solid var(--color-borde); background: var(--color-nube); color: var(--color-pino-hondo); } .ds-btn-secondary:hover, .ds-btn-secondary:active { background: var(--color-pino-claro); } .ds-btn-secondary:focus-visible { outline: 3px solid var(--color-pino); outline-offset: 2px; } .ds-btn-secondary:disabled { cursor: not-allowed; opacity: 0.55; }"
+    },
+    {
+      "name": "Botón de texto",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Acción menor dentro de una fila, como cambiar un alimento.",
+      "html": "<button class=\"ds-btn-text\">Cambiar</button>",
+      "css": ".ds-btn-text { font-family: var(--font-sans); display: inline-flex; min-height: 44px; align-items: center; justify-content: center; padding: 8px 20px; border: 0; border-radius: var(--radius-control); font-size: 1.125rem; line-height: 1.5; font-weight: 700; cursor: pointer; transition: color 200ms, background-color 200ms; padding: 8px; background: transparent; color: var(--color-pino); text-decoration: underline 1px; text-underline-offset: 4px; } .ds-btn-text:hover, .ds-btn-text:active { color: var(--color-pino-hondo); text-decoration-thickness: 2px; } .ds-btn-text:focus-visible { outline: 3px solid var(--color-pino); outline-offset: 2px; } .ds-btn-text:disabled { cursor: not-allowed; opacity: 0.55; }"
+    },
+    {
+      "name": "Registro de comida",
+      "kind": "custom",
+      "refersTo": "registro-opcion",
+      "description": "Tres respuestas con el mismo peso visual; la elegida se llena de pino.",
+      "html": "<div class=\"ds-registro\" role=\"group\" aria-label=\"Registrar almuerzo\"><button aria-pressed=\"true\">La seguí</button><button aria-pressed=\"false\">La adapté</button><button aria-pressed=\"false\">Hoy no</button></div>",
+      "css": ".ds-registro { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; } .ds-registro button { font-family: var(--font-sans); min-height: 48px; padding: 0 8px; border: 1px solid var(--color-borde); border-radius: var(--radius-control); background: var(--color-nube); color: var(--color-pino-hondo); font-size: 1.125rem; font-weight: 700; cursor: pointer; transition: color 200ms, background-color 200ms; } .ds-registro button:hover, .ds-registro button:active { background: var(--color-pino-claro); } .ds-registro button[aria-pressed=\"true\"] { border-color: var(--color-pino); background: var(--color-pino); color: var(--color-nube); } .ds-registro button:focus-visible { outline: 3px solid var(--color-pino); outline-offset: 2px; }"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo con etiqueta siempre visible.",
+      "html": "<label class=\"ds-field\">Agregar producto<input class=\"ds-input\" type=\"text\"></label>",
+      "css": ".ds-field { font-family: var(--font-sans); display: flex; flex-direction: column; gap: 4px; color: var(--color-tinta); font-size: 1rem; line-height: 1.4; font-weight: 700; } .ds-input { font-family: var(--font-sans); box-sizing: border-box; min-height: 44px; width: 100%; padding: 0 12px; border: 1px solid var(--color-borde); border-radius: var(--radius-control); background: var(--color-nube); color: var(--color-tinta); font-size: 1.125rem; } .ds-input:focus-visible { outline: 3px solid var(--color-pino); outline-offset: 2px; }"
+    },
+    {
+      "name": "Selector segmentado",
+      "kind": "custom",
+      "refersTo": "segmented-item",
+      "description": "Elige entre pocas vistas del mismo contenido: días del plan o medidas.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Peso</button><button aria-pressed=\"false\">Cintura</button><button aria-pressed=\"false\">Grasa corporal</button></div>",
+      "css": ".ds-seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; border-radius: var(--radius-control); background: var(--color-bruma); } .ds-seg button { font-family: var(--font-sans); min-height: 44px; padding: 0 4px; border: 0; border-radius: 6px; background: transparent; color: var(--color-tinta-suave); font-size: 1rem; font-weight: 700; cursor: pointer; transition: color 200ms, background-color 200ms; } .ds-seg button:hover, .ds-seg button:active { color: var(--color-tinta); } .ds-seg button[aria-pressed=\"true\"] { background: var(--color-nube); color: var(--color-pino-hondo); } .ds-seg button:focus-visible { outline: 3px solid var(--color-pino); outline-offset: 2px; }"
+    },
+    {
+      "name": "Navegación lateral",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Navegación de escritorio sobre pino hondo.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Principal\"><a href=\"#\" aria-current=\"page\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4\"/></svg>Hoy</a><a href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"m7 14 4-4 4 4 5-6\"/></svg>Progreso</a></nav>",
+      "css": ".ds-nav { font-family: var(--font-sans); display: flex; flex-direction: column; gap: 4px; padding: 28px 16px; background: var(--color-pino-hondo); } .ds-nav a { display: flex; min-height: 48px; align-items: center; gap: 12px; padding: 0 12px; border-radius: var(--radius-control); color: var(--color-pino-claro); font-size: 1.125rem; font-weight: 500; text-decoration: none; transition: color 200ms, background-color 200ms; } .ds-nav a:hover, .ds-nav a:active { background: var(--color-pino); } .ds-nav a[aria-current=\"page\"] { background: var(--color-pino-claro); color: var(--color-pino-hondo); font-weight: 700; } .ds-nav a:focus-visible { outline: 3px solid var(--color-frailejon); outline-offset: -4px; }"
+    },
+    {
+      "name": "Etiqueta de menú de hoy",
+      "kind": "chip",
+      "refersTo": "chip-menu-de-hoy",
+      "description": "Señala el menú vigente. Es uno de los pocos usos del amarillo.",
+      "html": "<span class=\"ds-chip-hoy\">Es tu menú de hoy</span>",
+      "css": ".ds-chip-hoy { font-family: var(--font-sans); display: inline-block; padding: 4px 16px; border-radius: 9999px; background: var(--color-frailejon); color: var(--color-tinta); font-size: 1rem; line-height: 1.4; font-weight: 700; }"
+    },
+    {
+      "name": "Fila de la próxima comida",
+      "kind": "custom",
+      "refersTo": "hora-proxima",
+      "description": "Fila desplegable sobre niebla; solo la próxima lleva la hora en amarillo.",
+      "html": "<button class=\"ds-comida\" aria-expanded=\"false\"><span class=\"ds-comida-hora\">12:30 pm</span><span class=\"ds-comida-texto\"><strong>Almuerzo</strong><span>Lentejas con pollo y ensalada</span></span><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"/></svg></button>",
+      "css": ".ds-comida { font-family: var(--font-sans); display: flex; width: 100%; min-height: 64px; align-items: baseline; gap: 16px; padding: 14px 4px; border: 0; border-block: 1px solid var(--color-linea); background: transparent; color: var(--color-tinta); text-align: left; cursor: pointer; transition: background-color 200ms; } .ds-comida:hover, .ds-comida:active { background: var(--color-bruma); } .ds-comida:focus-visible { outline: 3px solid var(--color-pino); outline-offset: -4px; } .ds-comida-hora { box-sizing: border-box; width: 80px; flex-shrink: 0; padding: 0 4px; border-radius: 6px; background: var(--color-frailejon); font-size: 1rem; line-height: 24px; font-weight: 700; font-variant-numeric: lining-nums tabular-nums; text-align: center; } .ds-comida-texto { flex: 1; min-width: 0; } .ds-comida-texto strong { display: block; font-size: 1.3125rem; line-height: 1.35; } .ds-comida-texto span { display: block; color: var(--color-tinta-suave); font-size: 1rem; line-height: 1.4; } .ds-comida svg { flex-shrink: 0; align-self: center; color: var(--color-tinta-suave); }"
+    },
+    {
+      "name": "Puntos del horizonte",
+      "kind": "custom",
+      "description": "Comidas sobre la ladera: registrada, próxima y pendiente.",
+      "html": "<div class=\"ds-ladera\"><button data-estado=\"registrada\" aria-label=\"Desayuno, 7 am, La seguí\"><span><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></span>7 am</button><button data-estado=\"proxima\" aria-label=\"Almuerzo, 12:30 pm, próxima\"><span></span>12:30 pm</button><button data-estado=\"pendiente\" aria-label=\"Cena, 7 pm, sin registrar\"><span></span>7 pm</button></div>",
+      "css": ".ds-ladera { display: flex; justify-content: space-around; padding: 16px; background: linear-gradient(var(--capa-4), var(--capa-5)); } .ds-ladera button { font-family: var(--font-sans); display: flex; min-width: 44px; height: 64px; flex-direction: column; align-items: center; gap: 4px; border: 0; border-radius: var(--radius-control); background: transparent; color: var(--color-nube); font-size: 0.875rem; font-weight: 700; white-space: nowrap; cursor: pointer; } .ds-ladera button:focus-visible { outline: 3px solid var(--color-frailejon); outline-offset: 2px; } .ds-ladera span { box-sizing: border-box; display: grid; width: 24px; height: 24px; place-items: center; border: 2px solid var(--color-nube); border-radius: 9999px; background: var(--color-pino-hondo); color: var(--color-pino-hondo); transition: background-color 300ms; } .ds-ladera [data-estado=\"registrada\"] span { background: var(--color-nube); } .ds-ladera [data-estado=\"proxima\"] span { border-color: var(--color-frailejon); background: var(--color-frailejon); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El páramo al amanecer",
+    "overview": "El día es un paisaje que se recorre, no una meta que se cumple. En Hoy, un horizonte de montañas ocupa todo el ancho: el sol marca la hora y cada comida es un punto sobre la ladera. Las demás secciones conservan una franja baja del mismo paisaje, con la misma luz, para que toda la app ocurra en el mismo lugar y a la misma hora.\n\nDebajo del horizonte el tono es práctico. Las listas van escritas sobre la niebla, separadas por líneas finas, con texto grande y medidas caseras en negrita. Se leen de pie y a un brazo de distancia. La calma sale del aire, del verde azul frío y de tener un solo acento cálido en la interfaz, no de adornos.\n\nEl mundo rechaza anillos de progreso, rachas, tableros de calorías y rojos que juzguen lo que la persona comió o pesó. Registrar «Hoy no» tiene el mismo peso visual que registrar «La seguí».",
+    "keyCharacteristics": [
+      "Paisaje de montañas en capas, con luz que cambia según la hora en toda la app.",
+      "Fondo de niebla fría y clara; pino hondo en la navegación de escritorio.",
+      "Un solo acento cálido, el amarillo frailejón, reservado para el ahora.",
+      "Listas abiertas con líneas finas; un único panel blanco, el de la gráfica de Progreso.",
+      "Una sola familia humanista, Alegreya Sans, en tamaños generosos.",
+      "Superficies planas, sin sombras."
+    ],
+    "rules": [
+      {
+        "name": "The Ahora Rule",
+        "body": "El amarillo frailejón señala el momento presente: el sol, la próxima comida y el menú de hoy. Fuera de eso solo aparece como señal pasajera del sistema: selección de texto y foco sobre superficies oscuras. Si un elemento amarillo no responde «¿qué es ahora?», cambia de color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sin Juicio Rule",
+        "body": "Ningún color califica una comida, una medida ni un cambio de peso. La arcilla se usa solo cuando falla la app, y los tres estados de registro comparten el mismo estilo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Luz Rule",
+        "body": "Todo paisaje recibe `data-luz` según la hora: el horizonte de Hoy, la franja de las demás secciones y la entrada. Esa luz no sale del paisaje; los controles y las listas conservan siempre la paleta clara.",
+        "section": "colors"
+      },
+      {
+        "name": "The Medida de Casa Rule",
+        "body": "La medida casera va primero y en negrita; los gramos la siguen en tamaño label y tinta suave. Nunca al revés.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cifras Alineadas Rule",
+        "body": "Todos los números usan cifras de altura uniforme (`lining-nums`); en horas de la lista, gramos en columna y tablas se suma `tabular-nums`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lista sobre Niebla Rule",
+        "body": "Las listas y tablas se escriben directamente sobre el fondo con líneas de 1 px. El único panel blanco es el de la gráfica de Progreso, porque allí se lee una figura y no una lista.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do reservar `frailejon` para el ahora: sol, próxima comida y menú de hoy.",
+      "Do separar filas con líneas de 1 px en `linea` directamente sobre `niebla`.",
+      "Do usar `borde` en el contorno de botones, campos y casillas; `linea` es demasiado tenue para eso.",
+      "Do dar a los tres estados de registro el mismo tamaño, forma y color.",
+      "Do mostrar la medida casera en negrita antes de los gramos.",
+      "Do mantener áreas táctiles de 44 px o más y el foco visible de 3 px.",
+      "Do pasar `data-luz` a todo paisaje nuevo, para que la hora sea la misma en cada pantalla.",
+      "Do escribir los estilos en el `.module.css` del componente con `@apply`, y los colores y la tipografía compartidos en `src/styles/tokens.css`.",
+      "Do respetar `prefers-reduced-motion`: `base.css` reduce animaciones y transiciones a 0.01 ms."
+    ],
+    "donts": [
+      "Don't usar anillos de progreso, rachas, medallas ni tableros de calorías.",
+      "Don't usar rojo, verde o arcilla para juzgar una comida, un peso o una tendencia.",
+      "Don't meter listas o tablas en tarjetas blancas; el panel `nube` es de la gráfica de Progreso.",
+      "Don't agregar sombras; la separación es por tono o por línea.",
+      "Don't escribir clases de Tailwind en TSX.",
+      "Don't usar texto de menos de 0.875rem ni `frailejon` como color de texto sobre `niebla` (contraste de 1,4:1).",
+      "Don't llevar los colores de `data-luz` a controles, listas o navegación."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "b26e13c8c9e51c0905f012c985d444a95cc1a4a5d34e399d1822252872af1e8a"
+  }
+}

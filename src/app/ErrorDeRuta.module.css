@@ -1,0 +1,5 @@
+@reference '../styles/app.css';
+
+.pagina {
+  @apply mx-auto max-w-xl px-5 py-16;
+}

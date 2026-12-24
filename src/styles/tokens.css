@@ -1,0 +1,44 @@
+/* Páramo al amanecer: niebla, capas de montaña, pino y flor de frailejón.
+   Cambia aquí los colores y la tipografía de toda la app. */
+@theme {
+  --font-sans: 'Alegreya Sans', 'Gill Sans', 'Segoe UI', sans-serif;
+
+  --color-niebla: oklch(0.962 0.012 205);
+  --color-nube: oklch(0.993 0.004 205);
+  --color-bruma: oklch(0.915 0.022 205);
+  --color-linea: oklch(0.85 0.026 205);
+  --color-borde: oklch(0.58 0.045 205);
+
+  --color-tinta: oklch(0.27 0.045 205);
+  --color-tinta-suave: oklch(0.44 0.04 205);
+
+  --color-pino: oklch(0.42 0.072 192);
+  --color-pino-hondo: oklch(0.3 0.055 198);
+  --color-pino-claro: oklch(0.89 0.045 190);
+
+  --color-frailejon: oklch(0.86 0.14 95);
+  --color-frailejon-claro: oklch(0.95 0.055 97);
+
+  --color-arcilla: oklch(0.47 0.12 35);
+  --color-arcilla-clara: oklch(0.94 0.03 40);
+
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.35;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.4;
+  --text-base: 1.125rem;
+  --text-base--line-height: 1.5;
+  --text-lg: 1.3125rem;
+  --text-lg--line-height: 1.35;
+  --text-xl: 1.5625rem;
+  --text-xl--line-height: 1.25;
+  --text-2xl: 2rem;
+  --text-2xl--line-height: 1.12;
+  --text-3xl: 2.625rem;
+  --text-3xl--line-height: 1.05;
+
+  --radius-control: 0.625rem;
+  --radius-panel: 1rem;
+
+  --ease-calma: cubic-bezier(0.22, 1, 0.36, 1);
+}

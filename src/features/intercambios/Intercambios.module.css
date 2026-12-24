@@ -1,0 +1,49 @@
+@reference '../../styles/app.css';
+
+.filtros {
+  @apply mb-8 grid gap-4 sm:grid-cols-2;
+}
+
+.campo {
+  @apply flex flex-col gap-1 text-sm font-bold;
+}
+
+.entrada {
+  @apply min-h-12 w-full rounded-control border border-borde bg-nube px-3 text-base font-normal;
+}
+
+.grupos {
+  @apply gap-12 lg:columns-2;
+}
+
+.grupo {
+  @apply mb-10 break-inside-avoid;
+}
+
+.nombre {
+  @apply text-xl;
+}
+
+.descripcion {
+  @apply text-sm text-tinta-suave;
+}
+
+.alimentos {
+  @apply mt-3 divide-y divide-linea border-y border-linea;
+}
+
+.alimento {
+  @apply flex min-h-12 items-center justify-between gap-4 py-2;
+}
+
+.evitado {
+  @apply block text-xs text-tinta-suave;
+}
+
+.medida {
+  @apply shrink-0 text-right;
+}
+
+.gramos {
+  @apply ml-2 inline-block w-12 text-sm lining-nums tabular-nums text-tinta-suave;
+}

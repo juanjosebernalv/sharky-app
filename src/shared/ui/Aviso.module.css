@@ -1,0 +1,25 @@
+@reference '../../styles/app.css';
+
+.aviso {
+  @apply rounded-panel px-5 py-4;
+}
+
+.error {
+  @apply bg-arcilla-clara;
+}
+
+.neutro {
+  @apply bg-bruma;
+}
+
+.titulo {
+  @apply text-lg font-bold;
+}
+
+.error .titulo {
+  @apply text-arcilla;
+}
+
+.accion {
+  @apply mt-3;
+}

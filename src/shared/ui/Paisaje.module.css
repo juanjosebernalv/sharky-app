@@ -1,0 +1,29 @@
+@reference '../../styles/app.css';
+
+.paisaje {
+  @apply absolute inset-0 size-full;
+}
+
+/* Cada capa se aclara hacia abajo, como la niebla entre montañas. */
+.cima0 { stop-color: var(--capa-1); }
+.pie0 { stop-color: var(--capa-niebla); }
+.cima1 { stop-color: var(--capa-2); }
+.pie1 { stop-color: var(--capa-niebla); }
+.cima2 { stop-color: var(--capa-3); }
+.pie2 { stop-color: var(--capa-1); }
+.cima3 { stop-color: var(--capa-4); }
+.pie3 { stop-color: var(--capa-5); }
+
+.planta {
+  @apply absolute;
+  left: var(--x);
+  top: var(--y);
+}
+
+.silueta {
+  @apply absolute bottom-[-0.3rem] -translate-x-1/2;
+  height: var(--alto);
+  width: calc(var(--alto) * 0.75);
+  max-width: none;
+  fill: var(--capa-4);
+}

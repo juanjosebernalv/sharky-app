@@ -1,0 +1,84 @@
+@reference '../styles/app.css';
+
+.marco {
+  @apply min-h-dvh lg:grid lg:grid-cols-[15rem_minmax(0,1fr)];
+}
+
+.saltar {
+  @apply sr-only;
+}
+
+.saltar:focus {
+  @apply not-sr-only fixed top-3 left-3 z-20 rounded-control bg-nube px-4 py-3 font-bold;
+}
+
+.nav {
+  @apply fixed inset-x-0 bottom-0 z-10 border-t border-linea bg-nube;
+  @apply lg:sticky lg:inset-auto lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:border-0 lg:bg-pino-hondo lg:px-4 lg:py-7;
+}
+
+.marca {
+  @apply hidden px-3 pb-8 text-xl font-extrabold text-nube lg:block;
+}
+
+.lista {
+  @apply mx-auto grid max-w-xl grid-cols-5 lg:mx-0 lg:flex lg:flex-col lg:gap-1;
+}
+
+.soloEscritorio {
+  @apply hidden lg:block;
+}
+
+.enlace {
+  @apply relative flex min-h-16 flex-col items-center justify-center gap-1 text-xs font-medium text-tinta-suave;
+  @apply transition-colors duration-200;
+  @apply lg:min-h-12 lg:flex-row lg:justify-start lg:gap-3 lg:rounded-control lg:px-3 lg:text-base lg:text-pino-claro lg:hover:bg-pino;
+}
+
+.enlace[aria-current='page'] {
+  @apply font-bold text-pino-hondo lg:bg-pino-claro lg:text-pino-hondo;
+}
+
+.icono {
+  @apply size-6 rounded-full lg:size-5;
+}
+
+.enlace[aria-current='page'] .icono {
+  @apply h-7 w-12 bg-pino-claro py-0.5 lg:size-5 lg:bg-transparent lg:py-0;
+}
+
+.enlace:focus-visible {
+  outline-offset: -4px;
+}
+
+@media (width >= 64rem) {
+  .enlace:focus-visible {
+    outline-color: var(--color-frailejon);
+  }
+}
+
+.demo {
+  @apply mt-auto hidden px-3 text-xs text-pino-claro lg:block;
+}
+
+.contenido {
+  @apply pb-28 outline-none lg:pb-12;
+}
+
+.pie {
+  @apply px-5 pt-12 text-center text-xs text-tinta-suave lg:hidden;
+}
+
+@media (width < 64rem) {
+  .nav {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .enlace[data-padre] {
+    @apply font-bold text-pino-hondo;
+  }
+
+  .enlace[data-padre] .icono {
+    @apply h-7 w-12 bg-pino-claro py-0.5;
+  }
+}

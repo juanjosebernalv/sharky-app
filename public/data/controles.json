@@ -1,0 +1,26 @@
+[
+  {
+    "fecha": "2026-10-14",
+    "pesoKg": 96.2,
+    "cinturaCm": 101,
+    "caderaCm": 106.5,
+    "grasaPct": 29.5,
+    "musculoKg": 33.6
+  },
+  {
+    "fecha": "2026-11-12",
+    "pesoKg": 94.9,
+    "cinturaCm": 99.6,
+    "caderaCm": 105.8,
+    "grasaPct": 28.7,
+    "musculoKg": 33.8
+  },
+  {
+    "fecha": "2026-12-11",
+    "pesoKg": 93.8,
+    "cinturaCm": 98.2,
+    "caderaCm": 104.9,
+    "grasaPct": 27.9,
+    "musculoKg": 34.1
+  }
+]

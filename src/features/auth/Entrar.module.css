@@ -1,0 +1,44 @@
+@reference '../../styles/app.css';
+
+.pagina {
+  @apply grid min-h-dvh grid-rows-[auto_minmax(9rem,1fr)_auto];
+  background: linear-gradient(var(--cielo-alto), var(--cielo-bajo) 62%);
+  color: var(--sobre-cielo);
+}
+
+.texto {
+  @apply px-6 pt-[12dvh] text-center;
+}
+
+.titulo {
+  @apply text-3xl font-extrabold sm:text-[3.5rem];
+}
+
+.frase {
+  @apply mx-auto mt-3 max-w-[24ch] text-lg text-balance sm:max-w-none;
+}
+
+.paisaje {
+  @apply relative;
+}
+
+.acceso {
+  @apply relative -mt-px flex flex-col items-center px-6 pt-2 pb-[max(2.5rem,env(safe-area-inset-bottom))] text-center text-nube;
+  background: var(--capa-5);
+}
+
+.boton {
+  @apply min-h-14 w-full max-w-sm bg-nube text-lg text-pino-hondo hover:bg-pino-claro;
+}
+
+.boton:focus-visible {
+  outline-color: var(--color-nube);
+}
+
+.nota {
+  @apply mt-5 max-w-[46ch] text-sm text-pino-claro text-pretty;
+}
+
+.error {
+  @apply mt-4 max-w-[46ch] rounded-control bg-arcilla-clara px-4 py-3 text-arcilla;
+}

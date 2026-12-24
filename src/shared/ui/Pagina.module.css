@@ -1,0 +1,22 @@
+@reference '../../styles/app.css';
+
+.franja {
+  @apply relative h-14 lg:h-20;
+  background: linear-gradient(var(--cielo-alto), var(--cielo-bajo) 70%);
+}
+
+.pagina {
+  @apply mx-auto max-w-5xl px-5 pt-6 lg:px-10 lg:pt-9;
+}
+
+.encabezado {
+  @apply mb-7;
+}
+
+.titulo {
+  @apply text-2xl font-extrabold lg:text-3xl;
+}
+
+.intro {
+  @apply mt-2 max-w-[62ch] text-tinta-suave text-pretty;
+}

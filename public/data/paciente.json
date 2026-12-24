@@ -1,0 +1,26 @@
+{
+  "id": "pac-demo-001",
+  "nombre": "Jose Bernal",
+  "fechaNacimiento": "1988-03-17",
+  "tallaCm": 181,
+  "objetivo": "Reducir grasa corporal y ganar fuerza",
+  "profesional": "Dra. Laura Méndez",
+  "preferidos": [
+    "Lentejas",
+    "Trucha",
+    "Piña"
+  ],
+  "rechazados": [
+    {
+      "alimentoId": "remolacha",
+      "nombre": "Remolacha"
+    },
+    {
+      "alimentoId": "higado",
+      "nombre": "Hígado"
+    }
+  ],
+  "alergias": [],
+  "vasosDeAgua": 8,
+  "proximaCita": "2027-01-15"
+}

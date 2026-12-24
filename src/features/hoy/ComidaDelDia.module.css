@@ -1,0 +1,71 @@
+@reference '../../styles/app.css';
+
+.comida {
+  @apply scroll-mt-4 border-t border-linea first:border-t-0;
+}
+
+.titulo {
+  @apply flex min-h-16 w-full items-baseline gap-3 px-1 py-2.5 sm:gap-4 sm:py-3.5 text-left font-normal;
+  @apply transition-colors duration-200 hover:bg-bruma;
+}
+
+.titulo:focus-visible {
+  outline-offset: -4px;
+}
+
+.hora {
+  @apply w-19 shrink-0 text-sm leading-6 font-bold lining-nums tabular-nums text-tinta-suave;
+}
+
+.comida[data-proxima] .hora {
+  @apply -ml-1 w-20 rounded-md bg-frailejon px-1 text-center text-tinta;
+}
+
+.nombres {
+  @apply min-w-0 flex-1;
+}
+
+.tiempo {
+  @apply block text-lg font-bold;
+}
+
+.plato {
+  @apply block text-sm text-tinta-suave text-pretty;
+}
+
+.estado {
+  @apply shrink-0 self-center rounded-full bg-pino-claro px-3 py-1 text-xs font-bold text-pino-hondo;
+}
+
+.flecha {
+  @apply size-5 shrink-0 self-center text-tinta-suave transition-transform duration-200;
+}
+
+.titulo[aria-expanded='true'] .flecha {
+  @apply rotate-180;
+}
+
+.mensaje:not(:empty) {
+  @apply px-1 pb-3 text-sm font-medium text-pino sm:pl-24;
+}
+
+.panel {
+  @apply px-1 pb-5 sm:pl-24;
+}
+
+.porciones {
+  @apply mt-3 divide-y divide-linea border-t border-linea;
+}
+
+.registro {
+  @apply mt-1 grid grid-cols-3 gap-2;
+}
+
+.opcion {
+  @apply min-h-12 rounded-control border border-borde bg-nube px-2 font-bold text-pino-hondo;
+  @apply transition-colors duration-200 hover:bg-pino-claro;
+}
+
+.opcion[aria-pressed='true'] {
+  @apply border-pino bg-pino text-nube;
+}

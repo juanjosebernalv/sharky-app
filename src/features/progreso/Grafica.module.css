@@ -1,0 +1,37 @@
+@reference '../../styles/app.css';
+
+.grafica {
+  @apply relative h-64 border-b border-linea;
+}
+
+.linea {
+  @apply absolute inset-0 size-full;
+}
+
+.linea polyline {
+  fill: none;
+  stroke: var(--color-pino);
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.punto {
+  @apply absolute inset-y-0;
+  left: var(--x);
+}
+
+.marca {
+  @apply absolute size-3.5 -translate-1/2 rounded-full border-2 border-nube bg-pino;
+  top: var(--y);
+}
+
+.valor {
+  @apply absolute -translate-x-1/2 -translate-y-[calc(100%+0.75rem)] text-lg font-bold whitespace-nowrap;
+  top: var(--y);
+}
+
+.fecha {
+  @apply absolute bottom-2 -translate-x-1/2 text-sm whitespace-nowrap text-tinta-suave;
+}

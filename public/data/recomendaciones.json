@@ -1,0 +1,64 @@
+{
+  "temas": [
+    {
+      "id": "yogur",
+      "titulo": "Yogur y bebidas lácteas",
+      "resumen": "Que el primer ingrediente sea leche y no azúcar.",
+      "consejos": [
+        "Elige versiones naturales, sin azúcar añadida.",
+        "Dale sabor en casa con fruta picada.",
+        "Si un yogur dice \"light\", revisa igual la lista de ingredientes."
+      ]
+    },
+    {
+      "id": "quesos",
+      "titulo": "Quesos",
+      "resumen": "Los frescos y blancos son los que aparecen en tu plan.",
+      "consejos": [
+        "Prefiere los que indiquen bajo contenido de grasa.",
+        "Compara el sodio entre dos opciones y lleva la menor.",
+        "Corta y guarda porciones para tenerlas listas."
+      ]
+    },
+    {
+      "id": "cereales",
+      "titulo": "Pan, avena y cereales",
+      "resumen": "Busca que el grano entero aparezca de primero.",
+      "consejos": [
+        "Compra avena en hojuelas sin sabores añadidos.",
+        "En el pan, revisa que la harina integral o de centeno esté al comienzo de la lista.",
+        "Congela las tajadas que no uses en la semana."
+      ]
+    },
+    {
+      "id": "proteinas",
+      "titulo": "Carnes frías y enlatados",
+      "resumen": "Son una ayuda ocasional, no la base del plato.",
+      "consejos": [
+        "Escoge atún en agua y escúrrelo antes de servir.",
+        "Si compras jamón, busca una lista de ingredientes corta.",
+        "Deja pollo o huevos cocidos listos para los días ocupados."
+      ]
+    },
+    {
+      "id": "cocina",
+      "titulo": "En la cocina",
+      "resumen": "Preparar un poco antes hace más fácil el resto de la semana.",
+      "consejos": [
+        "Cocina leguminosas para varios días y congela por porciones.",
+        "Usa hierbas, limón y ajo para dar sabor.",
+        "Mide el aceite con una cucharadita en lugar de servirlo directo."
+      ]
+    },
+    {
+      "id": "fuera",
+      "titulo": "Cuando comes por fuera",
+      "resumen": "No hace falta que sea perfecto para que cuente.",
+      "consejos": [
+        "Busca un plato con proteína, verdura y un acompañamiento.",
+        "Pide la salsa aparte.",
+        "Regístralo como \"La adapté\" y sigue con la próxima comida."
+      ]
+    }
+  ]
+}

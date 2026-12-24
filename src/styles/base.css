@@ -1,0 +1,83 @@
+@layer base {
+  :root {
+    color-scheme: light;
+    accent-color: var(--color-pino);
+    scrollbar-color: var(--color-borde) transparent;
+  }
+
+  html {
+    @apply bg-niebla;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-niebla font-sans text-base text-tinta antialiased;
+    font-variant-numeric: lining-nums;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-bold text-balance;
+  }
+
+  button,
+  select,
+  [type='checkbox'],
+  label:has(input) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-pino);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-frailejon);
+    color: var(--color-tinta);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Controles nativos con el trazo de la app. */
+@layer base {
+  select {
+    appearance: none;
+    padding-right: 2.75rem !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23003536' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-position: right 0.75rem center;
+    background-size: 1.25rem;
+    background-repeat: no-repeat;
+  }
+
+  [type='checkbox'] {
+    appearance: none;
+    border: 1.5px solid var(--color-borde);
+    border-radius: 0.3125rem;
+    background: var(--color-nube) center / 100% no-repeat;
+    transition: background-color 150ms;
+  }
+
+  [type='checkbox']:checked {
+    border-color: var(--color-pino);
+    background-color: var(--color-pino);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 10.5 3.5 3.5L15 7'/%3E%3C/svg%3E");
+  }
+
+  @media (forced-colors: active) {
+    select,
+    [type='checkbox'] {
+      appearance: auto;
+    }
+  }
+}

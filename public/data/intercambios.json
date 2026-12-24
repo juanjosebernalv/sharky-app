@@ -1,0 +1,502 @@
+{
+  "grupos": [
+    {
+      "id": "cereales",
+      "nombre": "Cereales y tubérculos",
+      "descripcion": "Dan energía para el día.",
+      "alimentos": [
+        {
+          "id": "avena",
+          "nombre": "Avena en hojuelas",
+          "gramos": 30,
+          "cantidad": 3,
+          "unidad": "cucharada",
+          "unidadPlural": "cucharadas"
+        },
+        {
+          "id": "arroz-integral",
+          "nombre": "Arroz integral cocido",
+          "gramos": 75,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "quinua",
+          "nombre": "Quinua cocida",
+          "gramos": 80,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "pan-centeno",
+          "nombre": "Pan de centeno",
+          "gramos": 35,
+          "cantidad": 1,
+          "unidad": "tajada",
+          "unidadPlural": "tajadas"
+        },
+        {
+          "id": "arepa",
+          "nombre": "Arepa de maíz blanco",
+          "gramos": 55,
+          "cantidad": 1,
+          "unidad": "unidad pequeña",
+          "unidadPlural": "unidades pequeñas"
+        },
+        {
+          "id": "papa",
+          "nombre": "Papa común cocida",
+          "gramos": 110,
+          "cantidad": 1,
+          "unidad": "unidad mediana",
+          "unidadPlural": "unidades medianas"
+        },
+        {
+          "id": "platano-verde",
+          "nombre": "Plátano verde cocido",
+          "gramos": 65,
+          "cantidad": 0.25,
+          "unidad": "unidad",
+          "unidadPlural": "unidades"
+        },
+        {
+          "id": "arracacha",
+          "nombre": "Arracacha cocida",
+          "gramos": 85,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "pasta",
+          "nombre": "Pasta integral cocida",
+          "gramos": 70,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        }
+      ]
+    },
+    {
+      "id": "leguminosas",
+      "nombre": "Leguminosas",
+      "descripcion": "Aportan proteína vegetal y fibra.",
+      "alimentos": [
+        {
+          "id": "lenteja",
+          "nombre": "Lentejas cocidas",
+          "gramos": 110,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "garbanzo",
+          "nombre": "Garbanzos cocidos",
+          "gramos": 90,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "frijol-negro",
+          "nombre": "Fríjol negro cocido",
+          "gramos": 100,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "arveja",
+          "nombre": "Arveja verde cocida",
+          "gramos": 115,
+          "cantidad": 0.75,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "haba",
+          "nombre": "Habas cocidas",
+          "gramos": 95,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        }
+      ]
+    },
+    {
+      "id": "verduras",
+      "nombre": "Verduras",
+      "descripcion": "Dan volumen, color y fibra al plato.",
+      "alimentos": [
+        {
+          "id": "espinaca",
+          "nombre": "Espinaca fresca",
+          "gramos": 90,
+          "cantidad": 2,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "brocoli",
+          "nombre": "Brócoli cocido",
+          "gramos": 85,
+          "cantidad": 1,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "zanahoria",
+          "nombre": "Zanahoria rallada",
+          "gramos": 65,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "tomate",
+          "nombre": "Tomate",
+          "gramos": 100,
+          "cantidad": 1,
+          "unidad": "unidad mediana",
+          "unidadPlural": "unidades medianas"
+        },
+        {
+          "id": "pepino",
+          "nombre": "Pepino en rodajas",
+          "gramos": 110,
+          "cantidad": 1,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "calabacin",
+          "nombre": "Calabacín cocido",
+          "gramos": 100,
+          "cantidad": 1,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "lechuga",
+          "nombre": "Lechuga crespa",
+          "gramos": 120,
+          "cantidad": 2,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "habichuela",
+          "nombre": "Habichuela cocida",
+          "gramos": 80,
+          "cantidad": 0.75,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "remolacha",
+          "nombre": "Remolacha cocida",
+          "gramos": 60,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        }
+      ]
+    },
+    {
+      "id": "lacteos",
+      "nombre": "Lácteos",
+      "descripcion": "Aportan calcio y proteína.",
+      "alimentos": [
+        {
+          "id": "yogur",
+          "nombre": "Yogur natural sin azúcar",
+          "gramos": 150,
+          "cantidad": 0.75,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "leche",
+          "nombre": "Leche descremada",
+          "gramos": 220,
+          "cantidad": 1,
+          "unidad": "vaso",
+          "unidadPlural": "vasos"
+        },
+        {
+          "id": "kumis",
+          "nombre": "Kumis sin azúcar",
+          "gramos": 180,
+          "cantidad": 0.75,
+          "unidad": "vaso",
+          "unidadPlural": "vasos"
+        },
+        {
+          "id": "queso-fresco",
+          "nombre": "Queso fresco bajo en grasa",
+          "gramos": 50,
+          "cantidad": 1,
+          "unidad": "tajada",
+          "unidadPlural": "tajadas"
+        }
+      ]
+    },
+    {
+      "id": "frutas",
+      "nombre": "Frutas",
+      "descripcion": "Mejor enteras que en jugo.",
+      "alimentos": [
+        {
+          "id": "pina",
+          "nombre": "Piña picada",
+          "gramos": 110,
+          "cantidad": 0.75,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "papaya",
+          "nombre": "Papaya picada",
+          "gramos": 125,
+          "cantidad": 0.75,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        },
+        {
+          "id": "manzana",
+          "nombre": "Manzana",
+          "gramos": 100,
+          "cantidad": 1,
+          "unidad": "unidad pequeña",
+          "unidadPlural": "unidades pequeñas"
+        },
+        {
+          "id": "guayaba",
+          "nombre": "Guayaba",
+          "gramos": 95,
+          "cantidad": 1,
+          "unidad": "unidad mediana",
+          "unidadPlural": "unidades medianas"
+        },
+        {
+          "id": "pera",
+          "nombre": "Pera",
+          "gramos": 105,
+          "cantidad": 1,
+          "unidad": "unidad pequeña",
+          "unidadPlural": "unidades pequeñas"
+        },
+        {
+          "id": "banano",
+          "nombre": "Banano",
+          "gramos": 60,
+          "cantidad": 0.5,
+          "unidad": "unidad",
+          "unidadPlural": "unidades"
+        },
+        {
+          "id": "granadilla",
+          "nombre": "Granadilla",
+          "gramos": 85,
+          "cantidad": 1,
+          "unidad": "unidad",
+          "unidadPlural": "unidades"
+        },
+        {
+          "id": "mango",
+          "nombre": "Mango maduro picado",
+          "gramos": 75,
+          "cantidad": 0.5,
+          "unidad": "taza",
+          "unidadPlural": "tazas"
+        }
+      ]
+    },
+    {
+      "id": "proteinas",
+      "nombre": "Carnes y sustitutos",
+      "descripcion": "La base de proteína de cada comida.",
+      "alimentos": [
+        {
+          "id": "pollo",
+          "nombre": "Pechuga de pollo",
+          "gramos": 100,
+          "cantidad": 1,
+          "unidad": "filete mediano",
+          "unidadPlural": "filetes medianos"
+        },
+        {
+          "id": "trucha",
+          "nombre": "Trucha",
+          "gramos": 120,
+          "cantidad": 1,
+          "unidad": "filete mediano",
+          "unidadPlural": "filetes medianos"
+        },
+        {
+          "id": "tilapia",
+          "nombre": "Tilapia",
+          "gramos": 125,
+          "cantidad": 1,
+          "unidad": "filete mediano",
+          "unidadPlural": "filetes medianos"
+        },
+        {
+          "id": "atun",
+          "nombre": "Atún en agua, escurrido",
+          "gramos": 85,
+          "cantidad": 1,
+          "unidad": "lata pequeña",
+          "unidadPlural": "latas pequeñas"
+        },
+        {
+          "id": "huevo",
+          "nombre": "Huevo",
+          "gramos": 100,
+          "cantidad": 2,
+          "unidad": "unidad",
+          "unidadPlural": "unidades"
+        },
+        {
+          "id": "cerdo",
+          "nombre": "Lomo de cerdo",
+          "gramos": 95,
+          "cantidad": 1,
+          "unidad": "filete mediano",
+          "unidadPlural": "filetes medianos"
+        },
+        {
+          "id": "res",
+          "nombre": "Carne de res magra",
+          "gramos": 95,
+          "cantidad": 1,
+          "unidad": "filete mediano",
+          "unidadPlural": "filetes medianos"
+        },
+        {
+          "id": "tofu",
+          "nombre": "Tofu firme",
+          "gramos": 140,
+          "cantidad": 3,
+          "unidad": "tajada",
+          "unidadPlural": "tajadas"
+        },
+        {
+          "id": "higado",
+          "nombre": "Hígado de res",
+          "gramos": 90,
+          "cantidad": 1,
+          "unidad": "filete pequeño",
+          "unidadPlural": "filetes pequeños"
+        }
+      ]
+    },
+    {
+      "id": "grasas",
+      "nombre": "Grasas",
+      "descripcion": "Pequeñas cantidades, buen origen.",
+      "alimentos": [
+        {
+          "id": "aguacate",
+          "nombre": "Aguacate",
+          "gramos": 35,
+          "cantidad": 2,
+          "unidad": "tajada delgada",
+          "unidadPlural": "tajadas delgadas"
+        },
+        {
+          "id": "aceite-oliva",
+          "nombre": "Aceite de oliva",
+          "gramos": 5,
+          "cantidad": 1,
+          "unidad": "cucharadita",
+          "unidadPlural": "cucharaditas"
+        },
+        {
+          "id": "nuez",
+          "nombre": "Nueces",
+          "gramos": 12,
+          "cantidad": 3,
+          "unidad": "unidad",
+          "unidadPlural": "unidades"
+        },
+        {
+          "id": "almendra",
+          "nombre": "Almendras",
+          "gramos": 14,
+          "cantidad": 10,
+          "unidad": "unidad",
+          "unidadPlural": "unidades"
+        },
+        {
+          "id": "mani",
+          "nombre": "Maní sin sal",
+          "gramos": 15,
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "unidadPlural": "cucharadas"
+        },
+        {
+          "id": "chia",
+          "nombre": "Semillas de chía",
+          "gramos": 12,
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "unidadPlural": "cucharadas"
+        }
+      ]
+    },
+    {
+      "id": "dulces",
+      "nombre": "Azúcares y dulces",
+      "descripcion": "Para ocasiones, no para cada día.",
+      "alimentos": [
+        {
+          "id": "panela",
+          "nombre": "Panela rallada",
+          "gramos": 15,
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "unidadPlural": "cucharadas"
+        },
+        {
+          "id": "miel",
+          "nombre": "Miel de abejas",
+          "gramos": 14,
+          "cantidad": 2,
+          "unidad": "cucharadita",
+          "unidadPlural": "cucharaditas"
+        },
+        {
+          "id": "chocolate",
+          "nombre": "Chocolate negro",
+          "gramos": 12,
+          "cantidad": 1,
+          "unidad": "cuadro",
+          "unidadPlural": "cuadros"
+        },
+        {
+          "id": "mermelada",
+          "nombre": "Mermelada de mora",
+          "gramos": 18,
+          "cantidad": 1,
+          "unidad": "cucharada",
+          "unidadPlural": "cucharadas"
+        }
+      ]
+    }
+  ],
+  "libres": [
+    {
+      "id": "aromatica",
+      "nombre": "Aromática sin azúcar",
+      "gramos": 200,
+      "cantidad": 1,
+      "unidad": "pocillo",
+      "unidadPlural": "pocillos"
+    }
+  ]
+}

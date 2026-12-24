@@ -1,0 +1,230 @@
+{
+  "categorias": [
+    {
+      "id": "verduras",
+      "nombre": "Verduras",
+      "productos": [
+        {
+          "id": "verduras-1",
+          "nombre": "Tomate"
+        },
+        {
+          "id": "verduras-2",
+          "nombre": "Lechuga crespa"
+        },
+        {
+          "id": "verduras-3",
+          "nombre": "Brócoli"
+        },
+        {
+          "id": "verduras-4",
+          "nombre": "Espinaca"
+        },
+        {
+          "id": "verduras-5",
+          "nombre": "Zanahoria"
+        },
+        {
+          "id": "verduras-6",
+          "nombre": "Pepino"
+        },
+        {
+          "id": "verduras-7",
+          "nombre": "Calabacín"
+        },
+        {
+          "id": "verduras-8",
+          "nombre": "Habichuela"
+        }
+      ]
+    },
+    {
+      "id": "frutas",
+      "nombre": "Frutas",
+      "productos": [
+        {
+          "id": "frutas-1",
+          "nombre": "Papaya"
+        },
+        {
+          "id": "frutas-2",
+          "nombre": "Manzana"
+        },
+        {
+          "id": "frutas-3",
+          "nombre": "Guayaba"
+        },
+        {
+          "id": "frutas-4",
+          "nombre": "Piña"
+        },
+        {
+          "id": "frutas-5",
+          "nombre": "Pera"
+        },
+        {
+          "id": "frutas-6",
+          "nombre": "Granadilla"
+        },
+        {
+          "id": "frutas-7",
+          "nombre": "Banano"
+        },
+        {
+          "id": "frutas-8",
+          "nombre": "Mango"
+        }
+      ]
+    },
+    {
+      "id": "proteinas",
+      "nombre": "Proteínas",
+      "productos": [
+        {
+          "id": "proteinas-1",
+          "nombre": "Pechuga de pollo"
+        },
+        {
+          "id": "proteinas-2",
+          "nombre": "Trucha"
+        },
+        {
+          "id": "proteinas-3",
+          "nombre": "Tilapia"
+        },
+        {
+          "id": "proteinas-4",
+          "nombre": "Huevos"
+        },
+        {
+          "id": "proteinas-5",
+          "nombre": "Lomo de cerdo"
+        },
+        {
+          "id": "proteinas-6",
+          "nombre": "Carne de res magra"
+        },
+        {
+          "id": "proteinas-7",
+          "nombre": "Atún en agua"
+        }
+      ]
+    },
+    {
+      "id": "lacteos",
+      "nombre": "Lácteos",
+      "productos": [
+        {
+          "id": "lacteos-1",
+          "nombre": "Yogur natural sin azúcar"
+        },
+        {
+          "id": "lacteos-2",
+          "nombre": "Leche descremada"
+        },
+        {
+          "id": "lacteos-3",
+          "nombre": "Kumis sin azúcar"
+        },
+        {
+          "id": "lacteos-4",
+          "nombre": "Queso fresco bajo en grasa"
+        }
+      ]
+    },
+    {
+      "id": "granos",
+      "nombre": "Cereales, tubérculos y leguminosas",
+      "productos": [
+        {
+          "id": "granos-1",
+          "nombre": "Avena en hojuelas"
+        },
+        {
+          "id": "granos-2",
+          "nombre": "Arroz integral"
+        },
+        {
+          "id": "granos-3",
+          "nombre": "Quinua"
+        },
+        {
+          "id": "granos-4",
+          "nombre": "Pan de centeno"
+        },
+        {
+          "id": "granos-5",
+          "nombre": "Arepas de maíz blanco"
+        },
+        {
+          "id": "granos-6",
+          "nombre": "Pasta integral"
+        },
+        {
+          "id": "granos-7",
+          "nombre": "Papa común"
+        },
+        {
+          "id": "granos-8",
+          "nombre": "Arracacha"
+        },
+        {
+          "id": "granos-9",
+          "nombre": "Plátano verde"
+        },
+        {
+          "id": "granos-10",
+          "nombre": "Lentejas"
+        },
+        {
+          "id": "granos-11",
+          "nombre": "Garbanzos"
+        },
+        {
+          "id": "granos-12",
+          "nombre": "Fríjol negro"
+        }
+      ]
+    },
+    {
+      "id": "grasas",
+      "nombre": "Grasas y semillas",
+      "productos": [
+        {
+          "id": "grasas-1",
+          "nombre": "Aceite de oliva"
+        },
+        {
+          "id": "grasas-2",
+          "nombre": "Aguacate"
+        },
+        {
+          "id": "grasas-3",
+          "nombre": "Nueces"
+        },
+        {
+          "id": "grasas-4",
+          "nombre": "Almendras"
+        },
+        {
+          "id": "grasas-5",
+          "nombre": "Maní sin sal"
+        },
+        {
+          "id": "grasas-6",
+          "nombre": "Semillas de chía"
+        }
+      ]
+    },
+    {
+      "id": "otros",
+      "nombre": "Otros",
+      "productos": [
+        {
+          "id": "otros-1",
+          "nombre": "Hierbas para aromática"
+        }
+      ]
+    }
+  ]
+}

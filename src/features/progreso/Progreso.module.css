@@ -1,0 +1,62 @@
+@reference '../../styles/app.css';
+
+.vista {
+  @apply rounded-panel bg-nube p-4 sm:p-7;
+}
+
+.medidas {
+  @apply grid grid-cols-3 gap-1 rounded-control bg-bruma p-1 sm:max-w-md;
+}
+
+.medida {
+  @apply min-h-11 rounded-md px-1 text-sm font-bold text-tinta-suave transition-colors duration-200 hover:text-tinta;
+}
+
+.medida[aria-pressed='true'] {
+  @apply bg-nube text-pino-hondo;
+}
+
+.lectura {
+  @apply mt-6 max-w-[60ch] text-pretty;
+}
+
+.lectura strong {
+  @apply text-xl;
+}
+
+.subtitulo {
+  @apply mt-12 mb-3 text-xl;
+}
+
+.desborde {
+  @apply overflow-x-auto;
+}
+
+.tabla {
+  @apply w-full border-collapse text-sm lining-nums tabular-nums sm:text-base;
+}
+
+.tabla th,
+.tabla td {
+  @apply border-b border-linea py-3 pl-3 text-right whitespace-nowrap;
+}
+
+.tabla th:first-child {
+  @apply pl-0 text-left font-medium whitespace-normal;
+}
+
+.tabla thead th {
+  @apply text-sm font-bold text-tinta-suave;
+}
+
+.unidad {
+  @apply ml-1.5 text-xs text-tinta-suave;
+}
+
+.nota {
+  @apply mt-5 max-w-[62ch] text-sm text-tinta-suave;
+}
+
+.nota a {
+  @apply font-bold text-pino underline decoration-1 underline-offset-4 hover:decoration-2;
+}

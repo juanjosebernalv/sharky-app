@@ -1,0 +1,73 @@
+@reference '../../styles/app.css';
+
+.enlace {
+  @apply font-bold text-pino underline decoration-1 underline-offset-4 hover:decoration-2;
+}
+
+.barra {
+  @apply sticky top-0 z-5 -mx-5 mb-6 flex flex-wrap items-center justify-between gap-x-6 border-b border-linea bg-niebla px-5 py-2 lg:mx-0 lg:px-0;
+}
+
+.cuenta strong {
+  @apply text-xl;
+}
+
+.filtro {
+  @apply flex min-h-11 items-center gap-3 text-sm;
+}
+
+.casilla {
+  @apply size-5 shrink-0;
+}
+
+.categorias {
+  @apply gap-12 sm:columns-2;
+}
+
+.categoria {
+  @apply mb-9 break-inside-avoid;
+}
+
+.nombre {
+  @apply mb-1 text-lg font-bold;
+}
+
+.productos {
+  @apply divide-y divide-linea border-y border-linea;
+}
+
+.fila {
+  @apply flex items-center;
+}
+
+.producto {
+  @apply flex min-h-12 min-w-0 flex-1 items-center gap-4 px-1 py-2 break-words transition-colors duration-150 hover:bg-bruma;
+}
+
+.producto:has(:checked) span {
+  @apply text-tinta-suave line-through decoration-1;
+}
+
+.quitar {
+  @apply grid size-11 shrink-0 place-items-center rounded-control text-tinta-suave hover:bg-bruma hover:text-tinta;
+}
+
+.quitar svg {
+  @apply size-5;
+}
+
+.agregar {
+  @apply flex max-w-xl items-end gap-3;
+}
+
+.campo {
+  @apply flex min-w-0 flex-1 flex-col gap-1 text-sm font-bold;
+}
+
+.entrada {
+  @apply min-h-11 w-full rounded-control border border-borde bg-nube px-3 text-base font-normal;
+}
+
+.reinicio {
+  @apply mt-8 flex flex-wrap items-center gap-3;
+}
